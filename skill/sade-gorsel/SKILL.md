@@ -1,9 +1,9 @@
 ---
-name: ai-kokmasin
+name: sade-gorsel
 description: YouTube kapağı, dikey kapak, ürün ya da reklam görseli üretirken "AI kokmayan" kuralları uygular: gerçek yüz birebir, sade zemin, tek vurgu rengi, ışık eşleme, ölçülen marka rengi, tek detay değiştirme. Şu durumlarda kullan: "kapak yap", "thumbnail", "reels kapağı", "ürün görseli", "reklam görseli", "AI gibi durmasın".
 ---
 
-# AI Kokmasın
+# Sade Görsel
 
 Kurallar bu repodaki `KURALLAR.md`'de, istemler `istemler/` altında. Bu dosya yalnız iş akışı.
 Kit klasörünü bulamazsan kullanıcıya yolunu sor.

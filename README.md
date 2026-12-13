@@ -1,4 +1,4 @@
-# AI Kokmasın Kit
+# Sade Görsel Kit
 
 Yapay zeka ile görsel üretmek artık çok kolay ve çok ucuz. Sorun da burada başlıyor: kapaklar, menüler,
 reklamlar, gönderiler birbirine benzemeye başladı. Parlayan neon, plastik yüz, her yere saçılmış ışık,
@@ -12,7 +12,7 @@ Kurulacak program yok. Kurallar düz Markdown, istemler kopyala yapıştır, ara
 Claude Code kullanıyorsanız `skill/` klasörünü kopyalayın, kuralları her kapakta kendisi uygular.
 
 ```text
-ai-kokmasin-kit/
+sade-gorsel-kit/
   KURALLAR.md            kapak, sosyal medya ve içerik görseli kuralları + yayın öncesi kontrol
   istemler/
     kapak.md             YouTube kapağı istemi: yüz birebir, sade zemin, ışık eşleme
@@ -24,7 +24,7 @@ ai-kokmasin-kit/
     hex_olc.py           görseldeki rengi ölçer, hedef HEX'e uzaklığı (ΔE) verir
     kucuk_boy.py         kapağı YouTube'daki gerçek boyutta (168x94) gösterir
     fark_olc.py          "yalnız ceketi değiştir" dediniz, gerisi gerçekten aynı kaldı mı
-  skill/ai-kokmasin/
+  skill/sade-gorsel/
     SKILL.md             Claude Code için: kapak isteyince bu kuralları uygular
 ```
 
@@ -51,7 +51,7 @@ istemler çalışır; harfleri her seferinde gözle kontrol edin.
 ## Claude Code ile
 
 ```bash
-cp -r skill/ai-kokmasin ~/.claude/skills/
+cp -r skill/sade-gorsel ~/.claude/skills/
 ```
 
 Sonra "bu video için kapak yap" demeniz yeterli. Görsel üretme aracı bağlıysa (ör. Higgsfield MCP)
